@@ -1,5 +1,6 @@
-# Intro
-## guide namr : prof shishir
+# Welcome to the Engineering-Exploration
+## Guide Name : prof.shishir patil
+## TEAM NO - G07
 |sno|name|Rno|Srn|Group no|ph.no|address|hobbies|image|
 |---|--------|---|------------|---|----------|-----------|--------|----------------------------------------|
 |01|Ayub bawakhan|734|02fe22beco14|G07|7022481876|macche|badminton|![](https://github.com/ayubalikhan07/G07/blob/main/ayyub.jpg)|
