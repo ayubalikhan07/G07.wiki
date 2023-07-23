@@ -1,4 +1,4 @@
-# 1.use doyblintegrationto find regionbponded by y=x^2 and y=2x+3
+# 1.use double integration to find region bounded by y=x^2 and y=2x+3
 % Define the functions y = x^2 and y = 2x + 3
 f1 = @(x) x.^2;
 f2 = @(x) 2*x + 3;
